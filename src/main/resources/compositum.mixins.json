@@ -1,9 +1,9 @@
 {
 	"required": true,
-	"package": "com.justin.better_gardening.client.mixin",
+	"package": "com.justin.compositum.mixin",
 	"compatibilityLevel": "JAVA_25",
-	"client": [
-		"ExampleClientMixin"
+	"mixins": [
+		"ExampleMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

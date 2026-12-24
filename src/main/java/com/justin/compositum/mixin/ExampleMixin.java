@@ -1,4 +1,4 @@
-package com.justin.better_gardening.mixin;
+package com.justin.compositum.mixin;
 
 import net.minecraft.server.MinecraftServer;
 import org.spongepowered.asm.mixin.Mixin;

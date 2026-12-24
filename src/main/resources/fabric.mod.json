@@ -1,37 +1,37 @@
 {
 	"schemaVersion": 1,
-	"id": "better_gardening",
+	"id": "compositum",
 	"version": "${version}",
-	"name": "Better Gardening",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "compositum",
+	"description": "An automated composter with a furnace-like interface. 3x3 input grid, bonemeal output, every item composts on its own timer.",
 	"authors": [
-		"Me!"
+		"Justin"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/JustinCaseCoding/compositum",
+		"sources": "https://github.com/JustinCaseCoding/compositum"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/better_gardening/icon.png",
+	"license": "AGPL-3.0",
+	"icon": "assets/compositum/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.justin.better_gardening.BetterGardening"
+			"com.justin.compositum.Compositum"
 		],
 		"client": [
-			"com.justin.better_gardening.client.BetterGardeningClient"
+			"com.justin.compositum.client.CompositumClient"
 		]
 	},
 	"mixins": [
-		"better_gardening.mixins.json",
+		"compositum.mixins.json",
 		{
-			"config": "better_gardening.client.mixins.json",
+			"config": "compositum.client.mixins.json",
 			"environment": "client"
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.2",
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
