@@ -5,7 +5,7 @@
 	"name": "compositum",
 	"description": "An automated composter with a furnace-like interface. 3x3 input grid, bonemeal output, every item composts on its own timer.",
 	"authors": [
-		"Justin"
+		"JustinCaseCoding"
 	],
 	"contact": {
 		"homepage": "https://github.com/JustinCaseCoding/compositum",
