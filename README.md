@@ -22,4 +22,4 @@ For IDE setup see the [Fabric documentation](https://docs.fabricmc.net/develop/g
 
 ## License
 
-AGPL-3.0. See LICENSE.
+MIT. See LICENSE.

@@ -11,7 +11,7 @@
 		"homepage": "https://github.com/JustinCaseCoding/compositum",
 		"sources": "https://github.com/JustinCaseCoding/compositum"
 	},
-	"license": "AGPL-3.0",
+	"license": "MIT",
 	"icon": "assets/compositum/icon.png",
 	"environment": "*",
 	"entrypoints": {
